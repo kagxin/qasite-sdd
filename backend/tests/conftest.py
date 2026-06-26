@@ -15,7 +15,11 @@ from app.database import Base, get_db
 from app.models import *  # noqa: F401, F403
 
 # Use a separate test database
-TEST_DATABASE_URL = settings.DATABASE_URL.replace("/qasite", "/qasite_test")
+# If DATABASE_URL already points to a test database, use it directly
+if "/qasite_test" in settings.DATABASE_URL:
+    TEST_DATABASE_URL = settings.DATABASE_URL
+else:
+    TEST_DATABASE_URL = settings.DATABASE_URL.replace("/qasite", "/qasite_test")
 
 
 @pytest.fixture(scope="session")
