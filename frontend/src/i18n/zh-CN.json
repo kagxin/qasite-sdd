@@ -1,0 +1,44 @@
+{
+  "nav": {
+    "home": "首页",
+    "ask": "提问",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录",
+    "profile": "个人中心"
+  },
+  "common": {
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "search": "搜索",
+    "loading": "加载中...",
+    "noData": "暂无数据"
+  },
+  "question": {
+    "title": "标题",
+    "body": "内容",
+    "tags": "标签",
+    "ask": "提问",
+    "vote": "投票",
+    "answers": "回答",
+    "accepted": "已采纳"
+  },
+  "auth": {
+    "email": "邮箱",
+    "password": "密码",
+    "username": "用户名",
+    "login": "登录",
+    "register": "注册",
+    "forgotPassword": "忘记密码"
+  },
+  "errors": {
+    "required": "此项为必填项",
+    "minLength": "长度不能少于 {min} 个字符",
+    "maxLength": "长度不能超过 {max} 个字符",
+    "networkError": "网络错误，请稍后重试",
+    "unauthorized": "请先登录"
+  }
+}

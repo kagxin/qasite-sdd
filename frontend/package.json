@@ -1,0 +1,43 @@
+{
+  "name": "qasite-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore",
+    "format": "prettier --write src/",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:run": "vitest run"
+  },
+  "dependencies": {
+    "vue": "^3.5.0",
+    "vue-router": "^4.0.0",
+    "pinia": "^2.0.0",
+    "axios": "^1.0.0",
+    "element-plus": "latest",
+    "@element-plus/icons-vue": "latest",
+    "markdown-it": "latest",
+    "dompurify": "latest",
+    "vue-i18n": "^10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "vite": "latest",
+    "@vitejs/plugin-vue": "latest",
+    "vue-tsc": "latest",
+    "eslint": "latest",
+    "@typescript-eslint/parser": "latest",
+    "@typescript-eslint/eslint-plugin": "latest",
+    "eslint-plugin-vue": "latest",
+    "prettier": "latest",
+    "vitest": "latest",
+    "@vue/test-utils": "latest",
+    "jsdom": "latest",
+    "@types/markdown-it": "latest",
+    "@types/dompurify": "latest"
+  }
+}
